@@ -1,0 +1,21 @@
+# Python and local development
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.env
+.env.*
+
+# Downloaded survey, generated atlas and packaging output
+.cache/
+assets/
+build/
+dist/
+*.spec
+
+# Local preferences and diagnostic reports
+settings.json
+self-test.json
+wayfinder.lock
+*.log
